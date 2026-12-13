@@ -8,5 +8,15 @@
     "quota": 0,
     "status": "active",
     "joined": "13/12/2026 19:00"
+  },
+  {
+    "uid": "896020",
+    "username": "szxen",
+    "password": "pbkdf2$aa8b09ffee7625b0d1a1de3a4b89d4ab$fc9baacc112d7618ff28cfe5a5f956ea9d897044d6bd4f4f4c4ad4605c397e58",
+    "rank": "admin",
+    "access": "ch",
+    "quota": 10,
+    "status": "active",
+    "joined": "13/12/2026 22:53"
   }
 ]
