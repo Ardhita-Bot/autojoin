@@ -18,5 +18,15 @@
     "quota": 10,
     "status": "active",
     "joined": "13/12/2026 22:53"
+  },
+  {
+    "uid": "255433",
+    "username": "rizz",
+    "password": "pbkdf2$eb20c2899404a8305499e2768ccb2928$6b6689b7722f05781afa4569f30dd105d6605fb8b0a36484e588cca32adfbb34",
+    "rank": "member",
+    "access": "ch",
+    "quota": 5,
+    "status": "active",
+    "joined": "14/12/2026 06:27"
   }
 ]
