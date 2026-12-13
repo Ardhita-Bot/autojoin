@@ -1,0 +1,12 @@
+[
+  {
+    "uid": "100001",
+    "username": "ardhita",
+    "password": "pbkdf2$788d091133df2a7a45a85eeb29778439$4a51bb568c96c5cf81e4e3495819736f772a66369971df4fdca41c014b7d1beb",
+    "rank": "owner",
+    "access": "all",
+    "quota": 0,
+    "status": "active",
+    "joined": "13/12/2026 19:00"
+  }
+]
