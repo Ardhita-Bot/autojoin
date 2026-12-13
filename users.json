@@ -8,15 +8,5 @@
     "quota": 0,
     "status": "active",
     "joined": "13/12/2026 19:00"
-  },
-  {
-    "uid": "949738",
-    "username": "test",
-    "password": "pbkdf2$cb688e194898439a17fb6964edf40a2d$8602b780579aeefa7d93c66015421606e3fe9dc15d773c33d4f4edd73b77ae1a",
-    "rank": "admin",
-    "access": "ch",
-    "quota": 20,
-    "status": "active",
-    "joined": "13/12/2026 22:34"
   }
 ]
