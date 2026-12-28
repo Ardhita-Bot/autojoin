@@ -1,42 +1,28 @@
 [
   {
-    "uid": "100001",
-    "username": "ardhita",
-    "password": "pbkdf2$05bbb967e7c8b39645ee2935aac11f91$fa951342c2419449b48ec5b77addc5ffba3a36fa7e6f8a79f403247fef04027f",
-    "rank": "owner",
-    "access": "all",
-    "quota": 0,
-    "status": "active",
-    "joined": "13/12/2026 19:00"
-  },
-  {
-    "uid": "896020",
-    "username": "szxen",
-    "password": "pbkdf2$f22e55a65536a0dbf1f82292b6847223$89071d0aa9532af7d13ecd11cf44ace9d4a9e281e3cfec20a0c499e46eac834d",
+    "id": "6288985325598",
+    "nomor": "6288985325598",
+    "jid": "6288985325598@s.whatsapp.net",
+    "lid": "210999479119988@lid",
+    "nama": "Yanzz",
+    "username": "yanzz",
+    "password": "Yanzz",
+    "role": "admin",
     "rank": "admin",
-    "access": "ch",
-    "quota": 10,
+    "akses": "ch",
+    "totalIdch": 10,
+    "totalidch": 10,
+    "expiredAt": "permanent",
     "status": "active",
-    "joined": "13/12/2026 22:53"
-  },
-  {
-    "uid": "255433",
-    "username": "rizz",
-    "password": "pbkdf2$e758f17dd2d1f3c871ffbd1e8d429b83$2ab8625d9f006d0f45b550ef71133aa4c5c7130e879b2c75acd608ad75071794",
-    "rank": "member",
-    "access": "ch",
-    "quota": 5,
-    "status": "active",
-    "joined": "14/12/2026 06:27"
-  },
-  {
-    "uid": "558670",
-    "username": "rezx",
-    "password": "pbkdf2$1739aef04d101dc77e1741270f62ba67$d63f9567d710af5e49eb694d8fd6abd59f58cd28072401b9c263006ed7c6ad46",
-    "rank": "member",
-    "access": "ch",
-    "quota": 5,
-    "status": "active",
-    "joined": "14/12/2026 06:28"
+    "blacklisted": false,
+    "poin": 0,
+    "totalShare": 0,
+    "updatedAt": "28/12/2026 19:29:20 WIB",
+    "createdAt": "28/12/2026 19:29:20 WIB",
+    "sudahShare": false,
+    "lastShare": "",
+    "lastShareDate": "",
+    "lastShareCycle": "",
+    "shareKeterangan": ""
   }
 ]
